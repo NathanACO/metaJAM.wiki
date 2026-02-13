@@ -14,3 +14,15 @@ _bamdam_\
 --minreads (default=5)\
 --maxdamage (default=0.5)\
 TOP_GENUS (default=10) # Number of the most abundant genus to plot for damage
+
+_MMseqs2_
+MMSEQS2_THREADS (default=60)\
+MMSEQS2_MAX_SEQS (default=300)\
+MMSEQS2_MIN_LENGTH (default=30)\
+MIN_SEQID (default=0.93)\
+MIN_BITS (default=50)\
+MIN_QUERY_COV (default=0.95)\
+MAX_EVALUE (default="1e-5")\
+MMSEQS2_S (default=7.5)\
+MMSEQS2_SPACED_KMER_MODE (default=1)\
+MMSEQS2_SPLIT_MEM_LIMIT (default=220G)\
