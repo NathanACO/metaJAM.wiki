@@ -3,3 +3,5 @@ https://github.com/NathanACO/metaJAM.git
 
 Please ensure that you have Nextflow dependency well installed on your HPC cluster, along conda and docker container.
 
+Once running nextflow, you will not have to create or install any conda environments or docker containers as nextflow will handle all of that for you.
+
