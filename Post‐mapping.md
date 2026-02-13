@@ -25,4 +25,4 @@ MIN_QUERY_COV (default=0.95)\
 MAX_EVALUE (default="1e-5")\
 MMSEQS2_S (default=7.5)\
 MMSEQS2_SPACED_KMER_MODE (default=1)\
-MMSEQS2_SPLIT_MEM_LIMIT (default=220G)\
+MMSEQS2_SPLIT_MEM_LIMIT (default=220G)
