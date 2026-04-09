@@ -1,16 +1,16 @@
 To run metaJAM efficiently you can either download the latest version on the metaJAM GitHub webpage, or using git clone
 https://github.com/NathanACO/metaJAM.git
 
-Please ensure that you have Nextflow dependency well installed on your HPC cluster, along conda and docker container.
+Please ensure that you have Nextflow installed on your HPC cluster, along with Conda and Docker (Apptainer/Singularity) container.
 
-Once running nextflow, you will not have to create or install any conda environments or docker containers as nextflow will handle all of that for you.
+Once running Nextflow, you will not have to create or install any Conda environments or Cocker containers as Nextflow will handle that for you automatically.
 
-After the first run, metaJAM will creates different folders relative to the different steps of the pipeline, where the files will be stored:
+After the first run, metaJAM will create different folders relative to the different steps of the pipeline, where the files will be stored:
 - 00_Samples_prefix -> Containing files with list of processed samples at each step 
-- 01_fastp
-- 02_sga
-- 03_kraken_gtdb
-- 04_mapping
-- 05_filtering
-- 99_metrics
+- 01_fastp -> Containing trimmed and merged pair-end read files
+- 02_sga/02_prinseq -> Containing read files where low-complexity sequences have been removed
+- 03_kraken_gtdb -> Containing the unclassified and classified microbial read files
+- 04_mapping -> Containing the mapped and unmapped read files
+- 05_filtering -> Containing the ngsLCA and bamdam files
+- 99_metrics -> Containing metrics tsv-files
 - log -> Containing one error and one out folder where the sbatch information are stored
