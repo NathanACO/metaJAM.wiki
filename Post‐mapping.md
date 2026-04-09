@@ -1,14 +1,14 @@
-# Lowest common ancestor
-Each mapped read is assigned to the lowest supported taxonomic node using ngsLCA.
+# Lowest common ancestor (LCA)
+Each mapped read is assigned to the lowest supported taxonomic node using ngsLCA. This requires an NCBI accession ID to taxonomic ID file in order for the algorithm to correlate reads mapped to an accession with a taxon.
 
 # Post LCA
 ## Bamdam
-They are then being processed by the post-LCA authentication toolkit bamdam.
+The reads are then being processed by the post-LCA authentication toolkit bamdam. It calculates the average DNA damage for each taxa in each sample, and outputs a tsv-file and the top damaged taxa per sample visualized with "smiley plots".
 
 ## MMseqs2
-An extra evaluation step can be performed by enabling MMseqs2 module of metaJAM. A set of bamdam's refined reads assigned to taxa of interest (define by the user or arbitrary taken as the 10 most abundant genus per kingdom) are queried against a large reference database. We advise for this step to use the NCBI nt database.
+An extra evaluation step can be performed by enabling the MMseqs2 module of metaJAM. MMseqs2 is a Basic Local Alignment Search Tool (BLAST). A set of bamdam's refined reads assigned to taxa of interest (defined by the user or arbitrary taken as the 10 most abundant genus per kingdom) are queried against a large reference database. We advise to use the MMseqs2 NCBI nt database for this step.
 
-Several parameters can be specified on the different step:\
+Several parameters can be specified in the different steps:\
 _bamdam_\
 --stranded (default=ds)\
 --minreads (default=5)\
