@@ -11,6 +11,6 @@ After the first run, metaJAM will create different folders relative to the diffe
 - 02_sga/02_prinseq -> Containing read files where low-complexity sequences have been removed
 - 03_kraken_gtdb -> Containing the unclassified and classified microbial read files
 - 04_mapping -> Containing the mapped and unmapped read files
-- 05_filtering -> Containing the ngsLCA and bamdam files
+- 05_filtering -> Containing the ngsLCA, bamdam and MMseqs2 files
 - 99_metrics -> Containing metrics tsv-files
 - log -> Containing one error and one out folder where the sbatch information is stored
