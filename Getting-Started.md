@@ -13,4 +13,5 @@ After the first run, metaJAM will create different folders relative to the diffe
 - 04_mapping -> Containing the mapped and unmapped read files
 - 05_filtering -> Containing the ngsLCA, bamdam and MMseqs2 files
 - 99_metrics -> Containing metrics tsv-files
+- 100_plots -> Containing plots
 - log -> Containing one error and one out folder where the sbatch information is stored
