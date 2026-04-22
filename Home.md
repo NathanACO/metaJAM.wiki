@@ -2,9 +2,10 @@ Welcome to the metaJAM wiki!
 
 **metaJAM** was designed to be a simplified, scalable, reproducible, and user-friendly Nextflow pipeline to address metagenomic analyses of ancient DNA, specifically designed for eukaryote detection. 
 
-In this pipeline you will retrieve up-to-date tools for ancient metagenomic analysis, paired with different diagnostic and visualization plots to help you to better understand the taxonomic composition of your samples.
+In this pipeline you will recieve up-to-date tools for ancient metagenomic analysis, paired with different diagnostic and visualization plots to help you to better understand the taxonomic composition of your samples.
 
-It has been designed to run on different HPC systems with only one command line, requiring only a previous installation Nextflow dependencies together with Conda (https://conda.io) for version control of used software.
+It has been designed to run on different HPC systems and requires only a previous installation of Nextflow dependencies together with Conda (https://conda.io) for software version control.
 
-The pipeline can run either from start to finish, or from any intermediate step as long as the list input files in correct format are provided. It also supports parallel execution, enabling simultaneous analysis of multiple ancient eDNA samples.
-We also strongly advise to investigate the first Nextflow runs in order to refine and optimize performance and runtime, depending to your HPC cluster, samples, and databases. 
+The pipeline can run either from start to finish, or from any intermediate step with the provision of a list of correctly-formatted input files. It also supports parallel execution, enabling simultaneous analysis of multiple ancient eDNA samples.
+
+We strongly advise users to investigate the first few Nextflow outputs for a given project and then adjust their settings to optimize performance, as resource demands will vary with different HPC cluster, sample, and database configurations.  
