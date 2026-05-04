@@ -1,6 +1,6 @@
 ## Recommendations
 
-### After the pipeline is finished
+### After the pipeline has finished
 Once the pipeline has finished, and no re-runs or restarts are necessary, it is highly recommended to delete the 'work' folder created from the Nextflow run. This folder contains intermediate files and is only useful for re-runs/restarts of the pipeline. The folder can also get relatively large in terms of files and file sizes.
 
 ## Trouble shooting
