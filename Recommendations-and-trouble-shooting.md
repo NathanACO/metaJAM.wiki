@@ -1,7 +1,7 @@
 ## Recommendations
 
 ### After the pipeline has finished
-Once the pipeline has finished, and no re-runs or restarts are necessary, it is highly recommended to delete all intermediate direcotires within the 'work' folder created from the Nextflow run but the conda/ (e.g., `find work -mindepth 1 -maxdepth 1 ! -name conda -exec rm -rf {} +`). These folders contain intermediate files and are only useful for re-runs/restarts of the pipeline. They can also get relatively large in terms of files and file sizes. 
+Once the pipeline has finished, and no re-runs or restarts are necessary, it is highly recommended to delete all intermediate directories within the 'work' folder created from the Nextflow run exepct the conda/-folder (e.g., `find work -mindepth 1 -maxdepth 1 ! -name conda -exec rm -rf {} +`). These folders contain intermediate files and are only useful for re-runs/restarts of the pipeline. They can also get relatively large in terms of files and file sizes. 
 
 If you want to clean memory more conservatively to be able to resume previous run. Use `nextflow clean -f -before run_id`. The run_id is in the format of adjective_scientist printed out at the start of the run.
 
