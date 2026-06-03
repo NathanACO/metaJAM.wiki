@@ -23,3 +23,5 @@ You can look up the trace_runIDXXX.txt (one line of example shown below), and go
 ```
 22      33/c6183f       19667719        MASK_MICROBIAL_LIKE_REGION:merge_bam (2) 
 ```
+
+- If you get a `Config parsing failed` error, make sure you are using the correct version of nextflow (25.10.0).
