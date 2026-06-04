@@ -25,3 +25,5 @@ You can look up the trace_runIDXXX.txt (one line of example shown below), and go
 ```
 
 - If you get a `Config parsing failed` error, make sure you are using the correct version of nextflow (25.10.0).
+
+- If you get a `Argument of file function cannot be null`, you can check if your input follows the input readme specification of the format such as sampleID[tab]file. Columns are seperated with tab. Some editors treat typed tab as many spaces. To avoid this and check, when you `cat -A file` in terminal, the seperator shall appear as ^I (tab) rather than empty (space).
